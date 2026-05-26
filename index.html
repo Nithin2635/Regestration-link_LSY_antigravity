@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LSY — Summer Slam 2026 & Grace Gala 2026 | Lourdes Shrine Youth</title>
+    <meta name="description" content="Lourdes Shrine Youth presents Summer Slam 2026 & Grace Gala 2026 — a premier youth sports and cultural fest by Our Lady of Lourdes Shrine, Perambur English Youth.">
+    <meta name="keywords" content="LSY, Lourdes Shrine Youth, Summer Slam 2026, Grace Gala 2026, youth fest, sports, cultural, Perambur">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ======================== -->
+    <!-- INTRO SCREEN             -->
+    <!-- ======================== -->
+    <div id="intro-screen">
+        <canvas id="intro-particles"></canvas>
+        <div class="intro-fog"></div>
+        <div class="intro-light-rays"></div>
+        <div id="intro-content">
+            <p class="intro-org" data-reveal>LOURDES SHRINE YOUTH</p>
+            <h1 class="intro-title" data-reveal>SUMMER SLAM <span class="year-accent">2026</span></h1>
+            <div class="intro-divider" data-reveal></div>
+            <h2 class="intro-secondary" data-reveal>GRACE GALA <span class="year-accent">2026</span></h2>
+            <p class="intro-church" data-reveal>Our Lady of Lourdes Shrine, Perambur — English Youth</p>
+            <button id="enter-btn" data-reveal>
+                <span class="btn-text">ENTER EVENTS</span>
+                <span class="btn-glow"></span>
+                <span class="btn-ripple"></span>
+            </button>
+        </div>
+    </div>
+
+    <!-- ======================== -->
+    <!-- CHURCH DOOR ANIMATION    -->
+    <!-- ======================== -->
+    <div id="church-overlay" aria-hidden="true">
+        <div class="church-scene">
+            <div class="church-haze"></div>
+            <!-- Arch frame -->
+            <div class="arch-container">
+                <div class="arch-frame">
+                    <div class="arch-glow-top"></div>
+                    <div class="arch-pillar arch-pillar-left"></div>
+                    <div class="arch-pillar arch-pillar-right"></div>
+                    <div class="arch-keystone"></div>
+                </div>
+                <!-- Doors -->
+                <div class="doors-wrapper">
+                    <div class="door door-left">
+                        <div class="door-panel">
+                            <div class="door-ornament"></div>
+                            <div class="door-ornament door-ornament-bottom"></div>
+                            <div class="door-cross">✝</div>
+                        </div>
+                    </div>
+                    <div class="door door-right">
+                        <div class="door-panel">
+                            <div class="door-ornament"></div>
+                            <div class="door-ornament door-ornament-bottom"></div>
+                            <div class="door-cross">✝</div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Divine light behind doors -->
+                <div class="divine-light"></div>
+                <div class="divine-rays">
+                    <div class="ray ray-1"></div>
+                    <div class="ray ray-2"></div>
+                    <div class="ray ray-3"></div>
+                    <div class="ray ray-4"></div>
+                    <div class="ray ray-5"></div>
+                    <div class="ray ray-6"></div>
+                    <div class="ray ray-7"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ======================== -->
+    <!-- MAIN WEBSITE             -->
+    <!-- ======================== -->
+    <div id="main-website" class="hidden">
+
+        <!-- NAVBAR -->
+        <nav id="navbar">
+            <div class="nav-inner">
+                <a href="#hero" class="nav-logo">
+                    <span class="nav-logo-icon">✝</span>
+                    <span class="nav-logo-text">LSY</span>
+                </a>
+                <div class="nav-links" id="nav-links">
+                    <a href="#hero" class="nav-link active">Home</a>
+                    <a href="#events" class="nav-link">Events</a>
+                    <a href="#about" class="nav-link">About Us</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </div>
+                <button class="nav-hamburger" id="nav-hamburger" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+
+        <!-- Mobile Nav Overlay -->
+        <div class="mobile-nav-overlay" id="mobile-nav-overlay">
+            <div class="mobile-nav-links">
+                <a href="#hero" class="mobile-nav-link">Home</a>
+                <a href="#events" class="mobile-nav-link">Events</a>
+                <a href="#about" class="mobile-nav-link">About Us</a>
+                <a href="#contact" class="mobile-nav-link">Contact</a>
+            </div>
+        </div>
+
+        <!-- HERO SECTION -->
+        <section id="hero">
+            <canvas id="hero-particles"></canvas>
+            <div class="hero-gradient-orbs">
+                <div class="hero-orb hero-orb-1"></div>
+                <div class="hero-orb hero-orb-2"></div>
+                <div class="hero-orb hero-orb-3"></div>
+            </div>
+            <div class="hero-grid-lines"></div>
+            <div class="hero-content">
+                <p class="hero-presents scroll-reveal">LSY PRESENTS</p>
+                <h1 class="hero-title scroll-reveal">
+                    SUMMER SLAM <span class="hero-year">2026</span>
+                </h1>
+                <div class="hero-ampersand scroll-reveal">&amp;</div>
+                <h2 class="hero-subtitle scroll-reveal">
+                    GRACE GALA <span class="hero-year">2026</span>
+                </h2>
+                <div class="hero-line scroll-reveal"></div>
+                <div class="hero-buttons scroll-reveal">
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSd5XyTN6auUqQ6KlfndC7biuKtyEYuOk8IvewpCWcnnBpF6ww/viewform?usp=publish-editor"
+                       target="_blank" rel="noopener" class="btn btn-primary" id="hero-register-btn">
+                        <span>Register Now</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </a>
+                    <a href="#events" class="btn btn-secondary" id="hero-explore-btn">
+                        <span>Explore Events</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-scroll-indicator scroll-reveal">
+                <div class="scroll-mouse">
+                    <div class="scroll-wheel"></div>
+                </div>
+                <span>Scroll to explore</span>
+            </div>
+        </section>
+
+        <!-- EVENTS SECTION -->
+        <section id="events">
+            <div class="section-bg-glow"></div>
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <p class="section-tag">WHAT'S IN STORE</p>
+                    <h2 class="section-title">THE EVENTS</h2>
+                    <div class="section-divider">
+                        <span></span><span></span><span></span>
+                    </div>
+                </div>
+
+                <!-- Event Category Tabs -->
+                <div class="event-tabs scroll-reveal">
+                    <button class="event-tab active" data-tab="sports">⚡ Sports Events</button>
+                    <button class="event-tab" data-tab="onstage">🎭 On-Stage</button>
+                    <button class="event-tab" data-tab="offstage">🎨 Off-Stage</button>
+                </div>
+
+                <!-- Sports Events Grid -->
+                <div class="events-panel active" id="sports-panel">
+                    <div class="events-grid" id="sports-grid">
+                        <!-- Populated by JS -->
+                    </div>
+                </div>
+
+                <!-- On-Stage Events Grid -->
+                <div class="events-panel" id="onstage-panel">
+                    <div class="events-grid" id="onstage-grid">
+                        <!-- Populated by JS -->
+                    </div>
+                </div>
+
+                <!-- Off-Stage Events Grid -->
+                <div class="events-panel" id="offstage-panel">
+                    <div class="events-grid" id="offstage-grid">
+                        <!-- Populated by JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ANGLED DIVIDER -->
+        <div class="angled-divider"></div>
+
+        <!-- ABOUT US SECTION -->
+        <section id="about">
+            <div class="section-bg-glow glow-alt"></div>
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <p class="section-tag">WHO WE ARE</p>
+                    <h2 class="section-title">ABOUT US</h2>
+                    <div class="section-divider">
+                        <span></span><span></span><span></span>
+                    </div>
+                </div>
+
+                <div class="about-hero scroll-reveal">
+                    <div class="about-quote-card">
+                        <div class="quote-mark">"</div>
+                        <p class="about-motto">Hearts on Fire, Feet on the Move.</p>
+                        <p class="about-motto-sub">— Lourdes Shrine Youth</p>
+                    </div>
+                </div>
+
+                <div class="about-content">
+                    <div class="about-story scroll-reveal">
+                        <div class="about-story-card">
+                            <div class="story-icon">🕊️</div>
+                            <h3>Our Origin</h3>
+                            <p>Lourdes Shrine Youth (LSY) was born from a vision to unite the English-speaking youth of Our Lady of Lourdes Shrine, Perambur, under one vibrant and faith-filled community. On <strong>August 11, 2023</strong>, under the spiritual guidance of <strong>Fr. Jeffrey Gladston SDB</strong> and <strong>Fr. Sathish Paul SDB</strong>, LSY was officially formed — igniting a movement that would grow beyond all expectations.</p>
+                        </div>
+                    </div>
+                    <div class="about-story scroll-reveal">
+                        <div class="about-story-card">
+                            <div class="story-icon">🔥</div>
+                            <h3>Our Journey</h3>
+                            <p>What began as a small gathering has blossomed into a dynamic youth ministry. With <strong>monthly gatherings</strong> filled with worship, fellowship, and creative activities, LSY quickly became the heartbeat of youth life at the parish. Our community is officially <strong>registered under the Archdiocese of Madras-Mylapore</strong> and proudly recognized by <strong>TCYM (Tamil Catholic Youth Movement)</strong>.</p>
+                        </div>
+                    </div>
+                    <div class="about-story scroll-reveal">
+                        <div class="about-story-card">
+                            <div class="story-icon">⭐</div>
+                            <h3>Our Growth</h3>
+                            <p>From a handful of passionate youth to a thriving community, LSY has seen remarkable growth. Our diverse membership spans various age groups united by faith and purpose. Through innovative programming, spiritual retreats, and community outreach, we maintain one of the lowest attrition rates among youth groups in the archdiocese — a testament to the genuine bonds and meaningful experiences we create together.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Timeline -->
+                <div class="about-timeline scroll-reveal">
+                    <h3 class="timeline-title">Our Milestones</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <span class="timeline-date">August 11, 2023</span>
+                                <h4>LSY Founded</h4>
+                                <p>Official formation under Fr. Jeffrey Gladston SDB & Fr. Sathish Paul SDB</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <span class="timeline-date">2023</span>
+                                <h4>Archdiocese Registration</h4>
+                                <p>Registered under the Archdiocese of Madras-Mylapore</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <span class="timeline-date">2024</span>
+                                <h4>TCYM Recognition</h4>
+                                <p>Officially recognized by Tamil Catholic Youth Movement</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <span class="timeline-date">2026</span>
+                                <h4>Summer Slam & Grace Gala</h4>
+                                <p>Our biggest youth sports & cultural fest yet</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Office Bearers -->
+                <div class="bearers-section scroll-reveal">
+                    <h3 class="bearers-title">Office Bearers</h3>
+                    <div class="bearers-grid" id="bearers-grid">
+                        <!-- Populated by JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ANGLED DIVIDER -->
+        <div class="angled-divider angled-divider-alt"></div>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact">
+            <div class="section-bg-glow"></div>
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <p class="section-tag">GET IN TOUCH</p>
+                    <h2 class="section-title">ENQUIRIES</h2>
+                    <div class="section-divider">
+                        <span></span><span></span><span></span>
+                    </div>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-card scroll-reveal">
+                        <div class="contact-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        </div>
+                        <h4>Address</h4>
+                        <p>LOURDES SHRINE YOUTH (LSY)<br>#17, Paper Mills Road,<br>Perambur, Chennai - 600011</p>
+                    </div>
+                    <div class="contact-card scroll-reveal">
+                        <div class="contact-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        </div>
+                        <h4>Phone</h4>
+                        <p><a href="tel:9790804671">9790804671</a></p>
+                    </div>
+                    <div class="contact-card scroll-reveal">
+                        <div class="contact-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        </div>
+                        <h4>Email</h4>
+                        <p><a href="mailto:lourdeshrineyouth@gmail.com">lourdeshrineyouth@gmail.com</a></p>
+                    </div>
+                    <div class="contact-card scroll-reveal">
+                        <div class="contact-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </div>
+                        <h4>Instagram</h4>
+                        <p><a href="https://instagram.com/lourdeshrine_youth" target="_blank" rel="noopener">@lourdeshrine_youth</a></p>
+                    </div>
+                    <div class="contact-card scroll-reveal">
+                        <div class="contact-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+                        </div>
+                        <h4>YouTube</h4>
+                        <p><a href="https://youtube.com/@LSY_Perambur" target="_blank" rel="noopener">@LSY_Perambur</a></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer id="footer">
+            <p>Created by Nithin Joseph.F</p>
+        </footer>
+    </div>
+
+    <!-- ======================== -->
+    <!-- EVENT MODAL              -->
+    <!-- ======================== -->
+    <div id="event-modal" class="modal-overlay" aria-hidden="true">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modal-close" aria-label="Close modal">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+            <div class="modal-header">
+                <div class="modal-icon" id="modal-icon"></div>
+                <h2 class="modal-title" id="modal-title"></h2>
+                <div class="modal-fee" id="modal-fee"></div>
+            </div>
+            <div class="modal-body">
+                <div class="modal-rules" id="modal-rules"></div>
+            </div>
+            <div class="modal-footer">
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSd5XyTN6auUqQ6KlfndC7biuKtyEYuOk8IvewpCWcnnBpF6ww/viewform?usp=publish-editor"
+                   target="_blank" rel="noopener" class="btn btn-primary modal-register" id="modal-register-btn">
+                    <span>REGISTER NOW</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
